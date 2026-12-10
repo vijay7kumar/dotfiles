@@ -19,6 +19,7 @@ terminal  kitty                      .config/kitty
 terminal  fastfetch                  .config/fastfetch
 terminal  btop                       .config/btop
 terminal  mpd/mpd.conf               .config/mpd/mpd.conf
+terminal  mpd/mpd.service.d          .config/systemd/user/mpd.service.d
 terminal  rmpc/config.ron            .config/rmpc/config.ron
 
 # ── tmux ─────────────────────────────────────────────────────

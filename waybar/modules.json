@@ -123,7 +123,7 @@
   "custom/wallpaper": {
     "format": "",
     "on-click": "bash -c waypaper &",
-    "on-click-right": "~/.config/hypr/scripts/wallpaper-effects.sh",
+    "on-click-right": "~/.config/jay/scripts/jay-wallpaper-effects",
     "tooltip-format": "Left: Select a wallpaper\nRight: Select wallpaper effect"
   },
   // Waybar Themes
@@ -338,7 +338,7 @@
     "tooltip-format-disconnected": "Disconnected",
     "max-length": 50,
     "on-click": "~/.config/jay/settings/networkmanager.sh",
-    "on-click-right": "~/.config/jay/scripts/nm-applet.sh toggle",
+    "on-click-right": "~/.config/jay/scripts/jay-toggle-nmapplet toggle",
   },
   // Battery
   "battery": {

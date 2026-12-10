@@ -1,1 +1,1 @@
-$(cat ~/.config/jay/settings/terminal.sh) --class dotfiles-floating -e ~/.config/jay/scripts/jay-install-system-updates
+~/.config/jay/scripts/jay-floating-term ~/.config/jay/scripts/jay-install-system-updates

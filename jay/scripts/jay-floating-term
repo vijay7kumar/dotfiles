@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Open the configured terminal as a floating "dotfiles" window running a command.
+# Usage: jay-floating-term <command> [args...]
+#
+# Terminals disagree on how a window class is set:
+#   ghostty needs --class=<reverse-DNS app id> (one argument, at least one dot)
+#   kitty / foot / alacritty accept a plain class name
+# The Hyprland rule "dotfiles-floating" in hypr/conf/jay.lua matches both forms.
+
+term="$(head -n1 "$HOME/.config/jay/settings/terminal.sh" 2>/dev/null | awk '{print $1}')"
+[ -z "$term" ] && term=ghostty
+
+case "$(basename "$term")" in
+    ghostty)   exec ghostty --class=com.jay.dotfiles-floating -e "$@" ;;
+    kitty)     exec kitty --class dotfiles-floating -e "$@" ;;
+    foot)      exec foot --app-id=dotfiles-floating "$@" ;;
+    alacritty) exec alacritty --class dotfiles-floating -e "$@" ;;
+    *)         exec "$term" -e "$@" ;;
+esac

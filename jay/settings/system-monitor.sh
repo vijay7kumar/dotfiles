@@ -1,1 +1,1 @@
-$(cat ~/.config/jay/settings/terminal.sh) --class dotfiles-floating -e btop
+~/.config/jay/scripts/jay-floating-term btop

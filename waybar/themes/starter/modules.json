@@ -99,7 +99,7 @@
     "custom/wallpaper": {
         "format": "",
         "on-click": "waypaper",
-        "on-click-right": "~/.config/hypr/scripts/wallpaper-effects.sh",
+        "on-click-right": "~/.config/jay/scripts/jay-wallpaper-effects",
         "tooltip": false
     },
 

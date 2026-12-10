@@ -146,7 +146,7 @@ hl.window_rule({
 -- ML4W Floating
 hl.window_rule({
     name = "dotfiles-floating",
-    match = {class = "dotfiles-floating"},
+    match = {class = [[^(dotfiles-floating|com\.jay\.dotfiles-floating)$]]},
     float = true,
     center = true,
     size = "1000 700"

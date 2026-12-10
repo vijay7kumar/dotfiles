@@ -117,7 +117,7 @@ FloatingWindow {
                 ML4WMenuItem { 
                     text: qsTr("Network");
                     onClicked: { 
-                        Quickshell.execDetached(["kitty", "--class", "dotfiles-floating", "-e", Quickshell.env("HOME") + "/.config/jay/scripts/jay-network"])
+                        Quickshell.execDetached([Quickshell.env("HOME") + "/.config/jay/scripts/jay-floating-term", Quickshell.env("HOME") + "/.config/jay/scripts/jay-network"])
                     }
                 }    
                 ML4WMenuItem { 
@@ -157,7 +157,7 @@ FloatingWindow {
                         if (root.isHyprlandSettingsInstalled) {
                             Quickshell.execDetached(["hyprmod"])
                         } else {
-                            Quickshell.execDetached(["kitty", "--class", "dotfiles-floating", "-e", Quickshell.env("HOME") + "/.config/jay/scripts/jay-install-hyprmod"])
+                            Quickshell.execDetached([Quickshell.env("HOME") + "/.config/jay/scripts/jay-floating-term", Quickshell.env("HOME") + "/.config/jay/scripts/jay-install-hyprmod"])
                         }
                     }
                 }
@@ -183,7 +183,7 @@ FloatingWindow {
                 ML4WMenuItem { 
                     text: qsTr("Display Manager");
                     onClicked: { 
-                        Quickshell.execDetached(["kitty", "--class", "dotfiles-floating", "-e", Quickshell.env("HOME") + "/.config/jay/scripts/jay-install-sddm"]) 
+                        Quickshell.execDetached([Quickshell.env("HOME") + "/.config/jay/scripts/jay-floating-term", Quickshell.env("HOME") + "/.config/jay/scripts/jay-install-sddm"]) 
                     }
                 }
                 ML4WMenuItem { 
@@ -195,7 +195,7 @@ FloatingWindow {
                 ML4WMenuItem { 
                     text: qsTr("Change Shell");
                     onClicked: { 
-                        Quickshell.execDetached(["kitty", "--class", "dotfiles-floating", "-e", Quickshell.env("HOME") + "/.config/jay/scripts/jay-change-shell"])
+                        Quickshell.execDetached([Quickshell.env("HOME") + "/.config/jay/scripts/jay-floating-term", Quickshell.env("HOME") + "/.config/jay/scripts/jay-change-shell"])
                     }
                 }
                 ML4WMenuItem { 

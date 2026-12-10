@@ -3,5 +3,5 @@
 if command -v hyprsysteminfo &> /dev/null; then
     hyprsysteminfo    
 else
-    kitty --class dotfiles-floating -e $HOME/.config/hypr/scripts/systeminfo.sh
+    $HOME/.config/jay/scripts/jay-floating-term $HOME/.config/hypr/scripts/systeminfo.sh
 fi
